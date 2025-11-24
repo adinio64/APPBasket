@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Marcador Hondarribia</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+<header>
+    <img src="escudo.jpg" class="logo" alt="Escudo Ikasbasket" />
+    <h1>Marcador Hondarribia</h1>
+</header>
+
+<section id="top">
+
+    <div class="team-block">
+        <div id="teamAName" class="team-name" onclick="editName('A')">Hondarribia</div>
+        <div id="scoreA" class="score">0</div>
+        <div class="stats">
+            Faltas: <span id="foulsA">0</span> |
+            Rebotes: <span id="rebA">0</span>
+        </div>
+    </div>
+
+    <div class="team-block">
+        <div id="teamBName" class="team-name" onclick="editName('B')">Equipo B</div>
+        <div id="scoreB" class="score">0</div>
+        <div class="stats">
+            Faltas: <span id="foulsB">0</span> |
+            Rebotes: <span id="rebB">0</span>
+        </div>
+    </div>
+
+</section>
+
+<section class="period-section" onclick="changePeriod()">
+    Tiempo actual: <span id="period">1</span> / 6
+</section>
+
+<section id="bottom">
+
+    <div class="control-box">
+        <h2 id="labelA">Hondarribia</h2>
+
+        <button onclick="addPoints('A',1)">+1</button>
+        <button onclick="addPoints('A',2)">+2</button>
+        <button onclick="addPoints('A',3)">+3</button>
+        <button onclick="subtractPoint('A')">-1</button>
+
+        <button class="action2" onclick="addFoul('A')">FALTA</button>
+        <button class="action2" onclick="addRebound('A')">REBOTE</button>
+    </div>
+
+    <div class="control-box">
+        <h2 id="labelB">Equipo B</h2>
+
+        <button onclick="addPoints('B',1)">+1</button>
+        <button onclick="addPoints('B',2)">+2</button>
+        <button onclick="addPoints('B',3)">+3</button>
+        <button onclick="subtractPoint('B')">-1</button>
+
+        <button class="action2" onclick="addFoul('B')">FALTA</button>
+        <button class="action2" onclick="addRebound('B')">REBOTE</button>
+    </div>
+
+</section>
+
+<button id="saveBtn" onclick="saveMatch()">Guardar partido</button>
+
+<script src="app.js"></script>
+
+</body>
+</html>

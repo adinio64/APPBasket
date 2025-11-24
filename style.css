@@ -1,0 +1,106 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background: linear-gradient(180deg, #0c5f28, #ffffff);
+    color: white;
+    text-align: center;
+}
+
+header {
+    background: rgba(0,0,0,0.2);
+    padding: 15px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    align-items: center;
+}
+
+.logo {
+    height: 70px;
+}
+
+#top {
+    margin-top: 20px;
+    display: flex;
+    justify-content: space-around;
+}
+
+.team-block {
+    width: 40%;
+    background: rgba(255,255,255,0.18);
+    padding: 20px;
+    border-radius: 15px;
+}
+
+.team-name {
+    font-size: 24px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.score {
+    font-size: 60px;
+    color: #00ff99;
+    font-weight: bold;
+}
+
+.stats {
+    margin-top: 10px;
+    font-size: 18px;
+}
+
+.period-section {
+    margin: 20px auto;
+    width: 70%;
+    font-size: 22px;
+    padding: 10px;
+    background: #0c5f28;
+    border: 2px solid white;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+#bottom {
+    margin-top: 25px;
+    display: flex;
+    justify-content: space-around;
+}
+
+.control-box {
+    width: 40%;
+    background: rgba(255,255,255,0.18);
+    padding: 20px;
+    border-radius: 15px;
+}
+
+button {
+    width: 70px;
+    height: 55px;
+    margin: 5px;
+    border-radius: 12px;
+    border: none;
+    background: white;
+    color: #0c5f28;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.action2 {
+    width: 120px;
+    background: #ffffff;
+    color: #0c5f28;
+    margin-top: 10px;
+}
+
+#saveBtn {
+    width: 80%;
+    height: 55px;
+    margin: 30px auto;
+    background: #0c5f28;
+    border-radius: 12px;
+    font-size: 22px;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
