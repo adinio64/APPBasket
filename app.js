@@ -48,12 +48,35 @@ function changePeriod() {
     updateDisplay();
 }
 
+function showTotal() {
+    let totalA = scores.A.reduce((a,b)=>a+b,0);
+    let totalB = scores.B.reduce((a,b)=>a+b,0);
+
+    document.getElementById("scoreA").textContent = totalA;
+    document.getElementById("scoreB").textContent = totalB;
+}
+
 function editName(team) {
     let newName = prompt("Nuevo nombre del equipo:");
     if (!newName) return;
 
     document.getElementById("team"+team+"Name").textContent = newName;
     document.getElementById("label"+team).textContent = newName;
+}
+
+function resetAll() {
+    scores = {
+        A: [0,0,0,0,0,0],
+        B: [0,0,0,0,0,0]
+    };
+
+    fouls.A = fouls.B = 0;
+    rebounds.A = rebounds.B = 0;
+    currentPeriod = 1;
+
+    document.getElementById("period").textContent = 1;
+
+    updateDisplay();
 }
 
 function saveMatch() {

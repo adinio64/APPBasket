@@ -36,8 +36,13 @@
 
 </section>
 
-<section class="period-section" onclick="changePeriod()">
-    Tiempo actual: <span id="period">1</span> / 6
+<section class="period-section">
+    <div id="periodButton" onclick="changePeriod()">
+        Tiempo actual: <span id="period">1</span> / 6
+    </div>
+    <div id="totalButton" onclick="showTotal()">
+        Resultado Total
+    </div>
 </section>
 
 <section id="bottom">
@@ -68,7 +73,10 @@
 
 </section>
 
-<button id="saveBtn" onclick="saveMatch()">Guardar partido</button>
+<div id="buttonRow">
+    <button id="saveBtn" onclick="saveMatch()">Guardar partido</button>
+    <button id="resetBtn" onclick="resetAll()">Reiniciar</button>
+</div>
 
 <script src="app.js"></script>
 

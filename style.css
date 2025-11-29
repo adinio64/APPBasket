@@ -51,13 +51,20 @@ header {
 
 .period-section {
     margin: 20px auto;
-    width: 70%;
-    font-size: 22px;
+    width: 90%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+#periodButton, #totalButton {
+    font-size: 20px;
     padding: 10px;
     background: #0c5f28;
     border: 2px solid white;
     border-radius: 10px;
     cursor: pointer;
+    width: 40%;
 }
 
 #bottom {
@@ -93,10 +100,16 @@ button {
     margin-top: 10px;
 }
 
-#saveBtn {
-    width: 80%;
+#buttonRow {
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+#saveBtn, #resetBtn {
+    width: 40%;
     height: 55px;
-    margin: 30px auto;
     background: #0c5f28;
     border-radius: 12px;
     font-size: 22px;
